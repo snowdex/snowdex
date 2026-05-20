@@ -1,8 +1,7 @@
 # 💫 About Me:
-Currently building Velora : India's First gamefied interval running app
-Full Stack web developer with cool approach towards mass problems
-AIML 
-<br>
+Currently building Velora : India's First gamefied interval running app <br>
+Full Stack web developer with cool approach towards mass problems <br>
+AIML <br>
 
 
 ## 🌐 Socials:
